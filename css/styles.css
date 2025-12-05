@@ -1,0 +1,21 @@
+body {
+    background: #e39beb;
+    background: linear-gradient(90deg, rgba(227, 155, 235, 1) 0%, rgba(87, 141, 199, 1) 100%, rgba(237, 221, 83, 1) 100%);
+    font-size: 50px;
+    padding: 50px;
+}
+.playpen-sans {
+    font-family: "Playpen Sans", cursive;
+}
+.cookie {
+    font-family: "Cookie", cursive;
+}
+.spectral {
+    font-family: "Spectral", serif;
+}
+.montserrat {
+    font-family: "Montserrat", sans-serif;
+}
+.lato {
+    font-family: "Lato", sans-serif;
+}
